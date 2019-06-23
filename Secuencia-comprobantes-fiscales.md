@@ -1,0 +1,1 @@
+![](https://github.com/EJLANDETAR/System_ERP_Net_Win/blob/master/secuencia-comprobantes-fiscales.PNG)
